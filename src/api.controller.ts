@@ -131,8 +131,15 @@ export class ApiController {
     return r.rows;
   }
 
+  // 서버 깨우기용(5분마다 불림). 여기서 DB를 부르면 Neon이 잠들지 못해 무료 사용량을 다 쓴다
   @Get("health")
-  async health() {
+  health() {
+    return { ok: true };
+  }
+
+  // DB 연결 확인용. 필요할 때만 직접 부른다
+  @Get("health/db")
+  async healthDb() {
     await pool.query("SELECT 1");
     return { ok: true };
   }

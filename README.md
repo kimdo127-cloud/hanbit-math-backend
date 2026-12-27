@@ -24,7 +24,7 @@ cp .env.example .env        # DATABASE_URL에 Render의 External Database URL을
 npm install
 npm run build
 npm run db:setup            # hw2에 표와 시연 데이터를 만든다 (hw2의 한빛수학 표를 지우고 다시 만듦)
-npm start                   # http://localhost:4000  · 확인: /health
+npm start                   # http://localhost:4000  · 확인: /health (서버), /health/db (DB 연결)
 ```
 
 ## Render 배포 (Web Service)
